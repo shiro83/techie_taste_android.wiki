@@ -13,15 +13,9 @@ Mac OSX 10.9.4
 1.  インストールしてない場合はインストール（JDK7以上）  
 [MacにJava(JDK)をインストール](http://qiita.com/ryo0301/items/3c9a02e03b4e9a41f576) ←この辺を参考  
 
-### Android SDK 
-
-1.  [https://developer.android.com/sdk/index.html#Other](https://developer.android.com/sdk/index.html#Other) にアクセスし、「android-sdk_<version>-macosx.zip」をクリック、適当に「agree」してダウンロードする。※stand-alone Android SDK Toolsをダウンロード
-
-1.  android-sdk_<version>-macosx.zipを解凍して出来た「/android-sdk-macosx」を/Applications/sdkを作成し移動する。 
-
 ### Android Studio  
 
-1.  [https://developer.android.com/sdk/installing/studio.html](https://developer.android.com/sdk/installing/studio.html) にアクセスし「Download Android Studio Beta with the Android SDK for Mac」をクリック、適当に「agree」してダウンロードする。
+1.  [https://developer.android.com/sdk/installing/studio.html](https://developer.android.com/sdk/installing/studio.html) にアクセスし「Android Studio for Mac」をクリック、適当に「agree」してダウンロードする。
 
 1. android-studio-ide-<version>-mac.zipを解凍して出来た「Android Studio」を`/Applications/sdk`に移動する。  
 
@@ -30,7 +24,7 @@ Mac OSX 10.9.4
 
 ## 設定
 
-### SDKダウンロード
+### SDK 等の追加インストール
 1. 「Welcome to Android Studio」の画面で`Configure -> Project Defaults -> Project Structure`を選択し、Android SDK location:に`/Applications/sdk/android-sdk-macosx`を設定する。
 
 1. Configure -> SDK Managerを選択し、「SDK Manager」を起動し、下記をインストールする。
