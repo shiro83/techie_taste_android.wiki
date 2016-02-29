@@ -22,7 +22,7 @@ Windows 7〜10
 
 ## 設定
 
-### SDKダウンロード
+### SDK 等の追加インストール
 1. 「Welcome to Android Studio」の画面で`Configure -> Project Defaults -> Project Structure`を選択し、Android SDK location:に`/Applications/sdk/android-sdk-macosx`を設定する。
 
 1. Configure -> SDK Managerを選択し、「SDK Manager」を起動し、下記をインストールする。
