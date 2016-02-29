@@ -2,7 +2,7 @@
 # インストール〜設定  
 
 ## 構成
-JDK + Andorid Studio + Android SDK
+JDK + Andorid Studio
 
 ## 環境
 Mac OSX 10.9.4  
@@ -17,9 +17,9 @@ Mac OSX 10.9.4
 
 1.  [https://developer.android.com/sdk/installing/studio.html](https://developer.android.com/sdk/installing/studio.html) にアクセスし「Android Studio for Mac」をクリック、適当に「agree」してダウンロードする。
 
-1. android-studio-ide-<version>-mac.zipを解凍して出来た「Android Studio」を`/Applications/sdk`に移動する。  
-
-1. 「Android Studio」をダブルクリックで起動する。※Macのセキュリティで起動出来ない場合はシステム環境設定>セキュリティとプライバシーに移動し、いい感じに解除する
+1. https://akira-watson.com/android/adt-mac.html
+1. 詳しくは[[Android] Android StudioをMacにインストールする](https://akira-watson.com/android/adt-mac.html)を参照。 
+1. Macのセキュリティで起動出来ない場合はシステム環境設定>セキュリティとプライバシーに移動し、いい感じに解除する
 
 
 ## 設定
