@@ -1,3 +1,40 @@
-[環境構築（Mac）](https://github.com/shiro83/techie_taste_android/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%EF%BC%88Mac%EF%BC%89)   
-[環境構築（Windows）]  (https://github.com/NwHub/techie_taste_android/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%EF%BC%88Ubuntu%EF%BC%89)
-[環境構築（共通・SDKの設定）](https://github.com/NwHub/techie_taste_android/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%EF%BC%88Ubuntu%EF%BC%89)  
+1. 「Welcome to Android Studio」の画面で`Configure -> Project Defaults -> Project Structure`を選択し、Android SDK location:に`/Applications/sdk/android-sdk-macosx`を設定する。
+
+1. Configure -> SDK Managerを選択し、「SDK Manager」を起動し、下記をインストールする。
+> **Note:**   
+> 残りのインストールはお好み（入れれば入れるほど重くなる）  
+> 同意する時、左のリストをクリックするのがコツ  
+> ５回ぐらいUpdateする
+> ADBでエラーとなるが無視  
+> インストール時間は1時間程度  
+   
+* Android SDK Tools
+* Android SDK Platform-tools
+* Android SDK Build-tools（最新）
+* Android L(全部)
+* Android 4.4W(全部)
+* Android 4.4.2(全部)
+* Android Support Repository
+* Android Support Library
+* Google Play services
+* Google Repository
+
+### IDE
+1. 日本語化　[[今から / 今さら] 始める Android Studio Setup (Hello world 付き)](http://qiita.com/kasaharu/items/357339340fa59ca9d978)  ←この辺を参考
+
+1. IDEの設定　[Android Studio のインストールから一通り設定するまでのメモ](http://qiita.com/bird_nitryn/items/f3e038f6f81b7af4f1e7)
+
+## テスト
+1. 「Welcome to Android Studio」の画面で`New Project`を選択する。
+1. Application Name等を適当に入力し、「Next」を押下する。
+1. 「Phone and Tablet」にチェックを入れ、「Minimum SDK」で「API19 Android4.4(Kitkat)」を選択し、「Next」を押下する。
+1. 「Blank Activety」を選択し、「Next」を押下する。
+1. 「Finish」を押下する。
+1. Tool -> Android -> Sync Project with Gradle Files を押下する。
+1. Tool -> Android -> AVD Manager を押下し、「Create a virtual device」を押下する。
+1. 「Nexus 4」を選択し、「Next」を押下する。
+1. `Release Name=KitKat` `API Level=19` `ABI=armeabi-v7a` `Target=Android 4.4.2` を選択し、「Next」を押下する。
+1. 「Finish」「OK」を押下する。
+1. Build -> Clean Project を押下する。
+1. Run -> Run'app' を押下する。
+1. エミュレータが起動したら、マウスでフリックするようにロックを解除、「Hello world!」と出れば成功。
