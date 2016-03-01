@@ -7,13 +7,12 @@
 > ５回ぐらいUpdateする
 > ADBでエラーとなるが無視  
 > インストール時間は1時間程度  
+> Androidのエミュレータを１つダウンロードするごとに10GB使う
    
 * Android SDK Tools
 * Android SDK Platform-tools
 * Android SDK Build-tools（最新）
-* Android L(全部)
-* Android 4.4W(全部)
-* Android 4.4.2(全部)
+* Android 5.0(全部)
 * Android Support Repository
 * Android Support Library
 * Google Play services
